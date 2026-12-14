@@ -6,9 +6,7 @@ A double-clicked submit button or a redelivered queue message can save the same 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3572A5?style=flat-square&labelColor=25292E)
 ![Flask](https://img.shields.io/badge/API-Flask%20%2B%20FastAPI-AD7F2B?style=flat-square&labelColor=25292E)
 
-Submit the same form through Flask or FastAPI, either synchronously or through a Celery worker. Both paths validate names and email addresses, save submissions, and reuse earlier writes when an idempotency key is replayed.
-
-Take-home assignment, extended as a personal project. Built with AI assistance.
+This project extends a take-home assignment with two ways to process the same form. Flask and FastAPI share validation and persistence logic. Both an immediate request and a queued Celery task can reuse the first successful write when a client retries with the same idempotency key.
 
 ## How it works
 
